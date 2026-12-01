@@ -1,6 +1,6 @@
 # Dock
 
-A floating app dock for NyxOS and [Omarchy](https://omarchy.org). It sits at the
+A floating app dock for NyxOS. It sits at the
 bottom of each screen, steps aside when a window needs the space, and takes its colors
 from the desktop theme.
 
